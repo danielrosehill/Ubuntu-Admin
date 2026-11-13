@@ -63,8 +63,8 @@ Never write to `~/.claude/plugins/desktop-manager/` — that path is clobbered o
     "Free-form notes the user gave during onboarding."
   ],
   "user": {
-    "name": "daniel",
-    "home": "/home/daniel"
+    "name": "alex",
+    "home": "/home/alex"
   }
 }
 ```
