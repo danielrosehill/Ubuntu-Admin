@@ -258,6 +258,10 @@ Abbreviations below: D = linux-desktop-mgmt, S = linux-server-mgmt, H = sysadmin
 
 Point your agent at this repository's `skills/` folder, or install it from a marketplace that lists `ubuntu-admin`. Each skill is self-contained Markdown. The two scripts are optional accelerators, and every skill gives the manual commands too.
 
+## Complementary plugins
+
+- [`ubuntu-security`](https://github.com/danielrosehill/Ubuntu-Security): Host security for Ubuntu desktops and servers: ufw firewall (setup, status, scoped allows, removal, diagnosing blocks),…
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
