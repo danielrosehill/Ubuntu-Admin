@@ -89,6 +89,6 @@ Files checked and their status, PATH findings (duplicates, missing, shadowed), s
 
 ## Related
 
-- `shell-aliases` — `~/.bash_aliases`.
+- `shell-aliases` plugin — `bash-aliases` for `~/.bash_aliases`, `z-aliases` for z jump names.
 - `dev-environment` — version-manager init lines.
 - `packages-cli-tools` — installing yadm.

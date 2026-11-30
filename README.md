@@ -131,7 +131,7 @@ ssh <host> 'bash -s' < ~/Ubuntu-Admin/scripts/status-snapshot.sh  # remote
 
 | Skill | What it does |
 | --- | --- |
-| `shell-aliases` | Add, edit, prune, list, document and back up `~/.bash_aliases`. |
+| `shell-aliases` | Moved: pointer to the `shell-aliases` plugin (`bash-aliases`, `z-aliases`, `setup`). |
 | `shell-config` | Validates bashrc and profile, analyses PATH, handles environment files and yadm dotfiles. |
 | `dev-environment` | Python (uv, pipx, pyenv), Node, Java (SDKMAN) and other SDK inventory and setup; git global config. |
 | `files-permissions` | Debugs "permission denied": path walk, ACLs, groups, mount options, AppArmor and snap denials. |
