@@ -58,7 +58,7 @@ uptime; free -h; df -h -x tmpfs -x squashfs -x overlay | awk 'NR==1 || $5+0>=90'
 
 Check whether it is recurring: `journalctl --since "7 days ago" | grep -c '<distinctive phrase>'`.
 
-For a hard freeze, a reboot with no logs, or kernel panics, the evidence is in previous boots and crash dumps. Hand over to the `linux-debugging` plugin (`investigate-last-crash`, `journal-inspect`, `boot-inspect`).
+For a hard freeze, a reboot with no logs, or kernel panics, the evidence is in previous boots and crash dumps. Hand over to the `linux-system-optimisation` plugin (`investigate-last-crash`, `journal-inspect`, `boot-inspect`).
 
 ## Confirm before
 
@@ -75,4 +75,4 @@ If the fix worked and was non-trivial, offer `system-change-log`.
 
 ## Related
 
-`system-status`, `system-resources`, `services-logs`, `services-check`. The `linux-debugging` plugin covers deep crash and boot forensics.
+`system-status`, `system-resources`, `services-logs`, `services-check`. The `linux-system-optimisation` plugin covers deep crash and boot forensics.

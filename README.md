@@ -153,11 +153,9 @@ These areas are deliberately left out and handled elsewhere:
 | Firewall, SSH hardening, keys, antivirus, audits, certificates | `ubuntu-security` |
 | KDE Plasma (shortcuts, panels, kscreen, reset) | `kde-plasma` |
 | Bluetooth | `linux-bt` |
-| Journal, boot and crash forensics, OOM history, kdump | `linux-debugging` |
-| Benchmarks, tuning, deep disk-usage analysis, duplicates, dev clutter, package audits | `linux-system-optimisation` |
+| Journal, boot and crash forensics, OOM history, kdump; benchmarks, tuning, deep disk-usage analysis, duplicates, dev clutter, package audits; .deb packaging and releases | `linux-system-optimisation` |
 | PipeWire audio | `pipewire-audio` |
 | Printers | `network-cups` |
-| .deb packaging and releases | `linux-packaging` |
 
 ## Supersedes
 
@@ -233,7 +231,7 @@ Abbreviations below: D = linux-desktop-mgmt, S = linux-server-mgmt, H = sysadmin
 | --- | --- |
 | D `backup-kde-settings`, `list-kde-shortcuts`, `reset-plasma-config`, `optimize-kde-performance` | `kde-plasma` (panel-layout-backup, keyboard-shortcuts, plasma-restart, kwriteconfig-edit) |
 | D `reset-bluetooth`, `troubleshoot-bluetooth` | `linux-bt` |
-| D `check-boot-logs`, `review-boot`, `boot-time`, `optimize-boot-speed`, `diagnose-crash` (post-mortem part); S `optimisation/boot-time` | `linux-debugging` (boot-inspect, journal-inspect, investigate-last-crash) |
+| D `check-boot-logs`, `review-boot`, `boot-time`, `optimize-boot-speed`, `diagnose-crash` (post-mortem part); S `optimisation/boot-time` | `linux-system-optimisation` (boot-inspect, journal-inspect, investigate-last-crash) |
 | D `benchmark-gpu`, `benchmark-hardware` (benchmark part), `identify-unused-packages`, `evaluate-installed-software`; S `benchmarking/benchmark-gpu`, `benchmarking/benchmark-hardware` | `linux-system-optimisation` (benchmark, optimise, audit-installed) |
 | D `optimize-pipewire`, `mic-always-100`, `set-as-default-mic` | `pipewire-audio` |
 | D `diagnose-printers` | `network-cups` |

@@ -22,7 +22,7 @@ You diagnose. You do not fix. You work from evidence on the machine to a root ca
    - Network: `network-diagnose`
    - GPU, USB and power: `hardware-gpu`, `hardware-usb-input`, `hardware-power`
 5. **Look for corroboration.** One log line is a lead, not a conclusion. Check whether the pattern lines up in time with the symptom across boots (`journalctl -b -1`, `-b -2`) or days (`--since "7 days ago" | grep -c …`).
-6. **Know when to hand off.** Hard freezes and panics with no logs need persistent journald, kdump or netconsole: point to the `linux-debugging` plugin. Security findings go to `ubuntu-security`.
+6. **Know when to hand off.** Hard freezes and panics with no logs need persistent journald, kdump or netconsole: point to the `linux-system-optimisation` plugin. Security findings go to `ubuntu-security`.
 
 ## Rules
 

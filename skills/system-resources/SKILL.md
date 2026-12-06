@@ -52,7 +52,7 @@ journalctl -u systemd-oomd --since "1 hour ago" --no-pager 2>/dev/null | tail
 
 ## 3. Live watching
 
-`htop` or `btop`, if installed. Otherwise use `top -o %MEM`, `watch -n2 free -h`, or `vmstat 2`. Over SSH, use `ssh -t <host> htop`. For historical "what happened at 3am", `sar` needs `sysstat` to have been collecting. The `linux-debugging` plugin covers setting that up.
+`htop` or `btop`, if installed. Otherwise use `top -o %MEM`, `watch -n2 free -h`, or `vmstat 2`. Over SSH, use `ssh -t <host> htop`. For historical "what happened at 3am", `sar` needs `sysstat` to have been collecting. The `linux-system-optimisation` plugin covers setting that up.
 
 ## Desktop vs server
 
@@ -74,4 +74,4 @@ journalctl -u systemd-oomd --since "1 hour ago" --no-pager 2>/dev/null | tail
 
 ## Related
 
-`performance-audit` (periodic spot check), `system-status`, `system-diagnose`, `services-manage` (resource limits), `docker-health`. The `linux-system-optimisation` plugin covers benchmarks and tuning. The `linux-debugging` plugin covers OOM history and oomd/earlyoom setup.
+`performance-audit` (periodic spot check), `system-status`, `system-diagnose`, `services-manage` (resource limits), `docker-health`. The `linux-system-optimisation` plugin covers benchmarks and tuning, OOM history and oomd/earlyoom setup.

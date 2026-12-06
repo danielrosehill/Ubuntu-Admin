@@ -106,4 +106,4 @@ This skill is read-only. If the user wants fixes (restart, disable, mask, `syste
 - `services-manage` — apply the fixes.
 - `services-logs` — longer log windows for a unit.
 - `system-status` — whole-machine snapshot.
-- `linux-debugging` plugin — boot-time failures and crash forensics in depth.
+- `linux-system-optimisation` plugin — boot-time failures and crash forensics in depth.

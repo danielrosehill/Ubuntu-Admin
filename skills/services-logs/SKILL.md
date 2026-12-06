@@ -106,4 +106,4 @@ Saved file path, window and filter used, counts by priority, top repeating messa
 
 - `services-check` — which units are failing.
 - `system-diagnose` — a live problem happening right now.
-- `linux-debugging` plugin — persistent journal setup, boot analysis, crash and freeze forensics.
+- `linux-system-optimisation` plugin — persistent journal setup, boot analysis, crash and freeze forensics.
